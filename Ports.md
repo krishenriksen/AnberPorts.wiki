@@ -9,29 +9,35 @@
 
 # Half-Life
 > Gordon Freeman must exit Black Mesa
-	valve directory
+
+    valve directory
 
 # Counter-Strike
-- Multiplayer first-person shooter video game
-	cstrike directory
+> Multiplayer first-person shooter video game
+
+    cstrike directory
 
 # Half-Life-Blue-Shift
-- Blue Shift is an expansion pack for the first-person shooter video game Half-Life
-	bshift directory
+> Blue Shift is an expansion pack for the first-person shooter video game Half-Life
+
+    bshift directory
 
 # Shadow-Warrior
-- Shadow Warrior is shooter video game
-	Sw.grp
-	sw.rts
-	GAME.DAT
-	GAME.IMG
+> Shadow Warrior is shooter video game
+
+    Sw.grp
+    sw.rts
+    GAME.DAT
+    GAME.IMG
 
 # Quake1
-- ID Software's Quake saga
-	PAK0.PAK
+> ID Software's Quake saga
+
+    PAK0.PAK
 
 # Quake2
-- ID Software's Quake saga
+> ID Software's Quake saga
+
     maps.lst
     models
     music
@@ -41,7 +47,8 @@
     textures
 
 # Quake3
-- ID Software's Quake saga
+> ID Software's Quake saga
+
     pak0.pk3
     pak1.pk3
     pak2.pk3
@@ -52,34 +59,30 @@
     pak7.pk3
     pak8.pk3
 
-Eduke32
-
-Duke Nukem 3D is a fps game
+# Eduke32
+> Duke Nukem 3D is a fps game
 
     duke3d.grp
     duke.rts
 
-Flashback
-
-The Quest for Identity - Delphine Software
+# Flashback
+> The Quest for Identity - Delphine Software
 
     DATA directory
 
-CannonBall
+# CannonBall
+> The Enhanced OutRun Engine
 
-The Enhanced OutRun Engine
-Cave-Story
+# Cave-Story
+> 2004 Metroidvania platform-adventure game
 
-2004 Metroidvania platform-adventure game
-Diablo1
-
-Beneath the town of Tristram, the player journeys
+# Diablo1
+> Beneath the town of Tristram, the player journeys
 
     diabdat.mpq
 
-Diablo2
-
-Diablo II is an action role-playing hack-and-slash computer video game
+# Diablo2
+> Diablo II is an action role-playing hack-and-slash computer video game
 
     d2data.mpq
     d2exp.mpq
@@ -94,21 +97,18 @@ Diablo II is an action role-playing hack-and-slash computer video game
     d2xtalk.mpq
     PLAYD2.MPQ
 
-Doom1
-
-1993 first-person shooter game developed by id Software
+# Doom1
+> 1993 first-person shooter game developed by id Software
 
     Doom.wad
 
-Doom2
-
-First-person shooter game by id Software
+# Doom2
+> First-person shooter game by id Software
 
     Doom2.wad
 
-Doom3
-
-2004 horror first-person shooter video game
+# Doom3
+> 2004 horror first-person shooter video game
 
     game00.pk4
     pak000.pk4
@@ -117,15 +117,14 @@ Doom3
     pak003.pk4
     pak004.pk4
 
-Keen
+# Keen
+> Series of side-scrolling platform video games
 
-Series of side-scrolling platform video games
-Rick-Dangerous
+# Rick-Dangerous
+> Platform game developed by Core Design
 
-Platform game developed by Core Design
 Wolfenstein-3D
-
-First-person shooter video game developed by id Software
+> First-person shooter video game developed by id Software
 
     AUDIOHED.WL1
     AUDIOT.WL1
@@ -136,9 +135,8 @@ First-person shooter video game developed by id Software
     VGAHEAD.WL1
     VSWAP.WL1
 
-Blood
-
-First-person shooter video game
+# Blood
+> First-person shooter video game
 
     blood000.dem
     blood003.dem
@@ -188,39 +186,34 @@ First-person shooter video game
     tiles014.art
     tiles017.art
 
-Exhumed
-
-First-person shooter
+# Exhumed
+> First-person shooter
 
     DEMO.VCR
     STUFF.DAT
 
-NAM
-
-NAM, sold under the name Napalm, first-person shooter video game
+# NAM
+> NAM, sold under the name Napalm, first-person shooter video game
 
     GAME.CON
     NAM.GRP
 
-Redneck-Rampage
-
-1997 first-person shooter game
+# Redneck-Rampage
+> 1997 first-person shooter game
 
     GAME.CON
     REDNECK.GRP
 
-Redneck-Rampage-Rides-Again
-
-Redneck Rampage Rides Again is a video game developed by Xatrix Entertainment
+# Redneck-Rampage-Rides-Again
+> Redneck Rampage Rides Again is a video game developed by Xatrix Entertainment
 
     REDNECK.GRP
 
-World-War-II-GI
+# World-War-II-GI
+> first-person shooter video game set during the events of World War II
 
-first-person shooter video game set during the events of World War II
-Sonic-Robo-Blast-2
-
-Fan-made, free Sonic-themed game using a modified version of the Doom engine
+# Sonic-Robo-Blast-2
+> Fan-made, free Sonic-themed game using a modified version of the Doom engine
 
     models
     models.dat
@@ -231,58 +224,54 @@ Fan-made, free Sonic-themed game using a modified version of the Doom engine
     srb2.pk3
     zones.pk3
 
-Alien-vs-Predator
+# Sonic-Robo-Blast-2-kart
+> Fan-made, free Sonic-themed game using a modified version of the Doom engine    
 
-2010 first-person shooter video game
+# Alien-vs-Predator
+> 2010 first-person shooter video game
 
     avp_huds directory
     avp_rifs directory
     fastfile directory
     language.txt directory
 
-Prince-of-Persia
-
-Video game franchise created by Jordan Mechner
+# Prince-of-Persia
+> Video game franchise created by Jordan Mechner
 
     data directory
     mods directory
 
-The-Ur-Quan-Masters
-
-The Ur-Quan Masters is the sequel to Star Control
+# The-Ur-Quan-Masters
+> The Ur-Quan Masters is the sequel to Star Control
 
     config
     content
 
-The-Clue
+# The-Clue
+> 1994 video game inspired by the 1986 game They Stole a Million
 
-1994 video game inspired by the 1986 game They Stole a Million
-Spelunky
+# Spelunky
+> Unique platformer with randomized levels that offer a challenging new experience
 
-Unique platformer with randomized levels that offer a challenging new experience
-AM2R
+# AM2R
+> Action-adventure game developed by Argentinian programmer Milton Guasti
 
-Action-adventure game developed by Argentinian programmer Milton Guasti
-System-Shock
-
-1994 first-person action-adventure video game
+# System-Shock
+> 1994 first-person action-adventure video game
 
     data directory
 
-Jedi-Academy
-
-First- and third-person shooter video game
+# Jedi-Academy
+> First- and third-person shooter video game
 
     assets0.pk3
     assets1.pk3
     assets2.pk3
     assets3.pk3
 
-Undertale
-
-Undertale is a 2D role-playing video game created by indie developer Toby Fox.
-
-Linux version from GOG works good.
+# Undertale
+> Undertale is a 2D role-playing video game created by indie developer Toby Fox.
+> Linux version from GOG works good.
 
     assets directory
     runner
