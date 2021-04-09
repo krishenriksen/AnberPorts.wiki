@@ -4,15 +4,15 @@
 
 # Grand Theft Auto: Vice City
 
-## 2002 action-adventure game developed by Rockstar North
+> 2002 action-adventure game developed by Rockstar North
 
 # Grand Theft Auto: San Andreas
 
-## 2004 action-adventure game developed by Rockstar North
+> 2004 action-adventure game developed by Rockstar North
 
 # Half-Life
 
-## Gordon Freeman must exit Black Mesa
+> Gordon Freeman must exit Black Mesa
 
 - valve directory
 
