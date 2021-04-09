@@ -1,6 +1,6 @@
 # Grand Theft Auto III
 
-## 2001 action-adventure game developed by DMA Design
+> 2001 action-adventure game developed by DMA Design
 
 # Grand Theft Auto: Vice City
 
