@@ -40,10 +40,8 @@
     pak2.pak
     textures
 
-Quake3
-
-ID Software's Quake saga
-
+# Quake3
+- ID Software's Quake saga
     pak0.pk3
     pak1.pk3
     pak2.pk3
