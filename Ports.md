@@ -1,47 +1,35 @@
 # Grand Theft Auto III
-
 > 2001 action-adventure game developed by DMA Design
 
 # Grand Theft Auto: Vice City
-
 > 2002 action-adventure game developed by Rockstar North
 
 # Grand Theft Auto: San Andreas
-
 > 2004 action-adventure game developed by Rockstar North
 
 # Half-Life
-
 > Gordon Freeman must exit Black Mesa
-
 - valve directory
 
 # Counter-Strike
+- Multiplayer first-person shooter video game
+> cstrike directory
 
-## Multiplayer first-person shooter video game
+# Half-Life-Blue-Shift
+- Blue Shift is an expansion pack for the first-person shooter video game Half-Life
+> bshift directory
 
-- cstrike directory
+# Shadow-Warrior
+- Shadow Warrior is shooter video game
+> Sw.grp
+> sw.rts
+> GAME.DAT
+> GAME.IMG
 
-Half-Life-Blue-Shift
+# Quake1
+- ID Software's Quake saga
 
-Blue Shift is an expansion pack for the first-person shooter video game Half-Life
-
-    bshift directory
-
-Shadow-Warrior
-
-Shadow Warrior is shooter video game
-
-    Sw.grp
-    sw.rts
-    GAME.DAT
-    GAME.IMG
-
-Quake1
-
-ID Software's Quake saga
-
-    PAK0.PAK
+> PAK0.PAK
 
 Quake2
 
