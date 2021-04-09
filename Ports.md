@@ -9,32 +9,29 @@
 
 # Half-Life
 > Gordon Freeman must exit Black Mesa
-- valve directory
+	valve directory
 
 # Counter-Strike
 - Multiplayer first-person shooter video game
-> cstrike directory
+	cstrike directory
 
 # Half-Life-Blue-Shift
 - Blue Shift is an expansion pack for the first-person shooter video game Half-Life
-> bshift directory
+	bshift directory
 
 # Shadow-Warrior
 - Shadow Warrior is shooter video game
-> Sw.grp
-> sw.rts
-> GAME.DAT
-> GAME.IMG
+	Sw.grp
+	sw.rts
+	GAME.DAT
+	GAME.IMG
 
 # Quake1
 - ID Software's Quake saga
+	PAK0.PAK
 
-> PAK0.PAK
-
-Quake2
-
-ID Software's Quake saga
-
+# Quake2
+- ID Software's Quake saga
     maps.lst
     models
     music
